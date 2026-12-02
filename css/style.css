@@ -1,0 +1,21 @@
+header{
+    background-color: rgb(253, 191, 98);
+    position: relative;
+    min-width: 30vh;
+}
+main{
+    background-color: aliceblue;
+    position: relative;
+    min-width: 50vh;
+}
+footer{
+    background-color: rgb(253, 191, 98);
+    position: relative;
+    min-width: 20vh;
+}
+footer a{
+    color: rgb(0, 0, 0);
+}
+footer a:hover{
+    color: wheat
+}
