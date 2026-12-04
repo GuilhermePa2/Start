@@ -1,21 +1,39 @@
 header{
-    background-color: rgb(253, 191, 98);
+    background-color: rgb(119, 6, 6);
     position: relative;
     min-width: 30vh;
 }
+.menu nav{
+    background-color: rgb(119, 6, 6);
+    position: relative;
+    min-width: 10vh;
+    text-decoration: none;
+    list-style-type: none;
+    color: black;
+}
 main{
-    background-color: aliceblue;
+    background-color: rgb(248, 248, 229);
     position: relative;
     min-width: 50vh;
 }
 footer{
-    background-color: rgb(253, 191, 98);
+    background-color: rgb(248, 248, 229);
     position: relative;
     min-width: 20vh;
 }
-footer a{
-    color: rgb(0, 0, 0);
+footer a, header a, .menu nav a, footer ul, header ul{
+    color: rgba(248, 248, 229);
+    text-decoration: none;
+    list-style-type: none;
 }
 footer a:hover{
     color: wheat
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+td{
+    text-align: center;
+    padding: 5%;
 }
